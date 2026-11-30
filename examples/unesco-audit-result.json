@@ -1,0 +1,11 @@
+{
+  "branch_files": 88,
+  "distinct_concepts": 4500,
+  "distinct_directed_typed_edges": 16926,
+  "distinct_targets_outside_inventory": 0,
+  "distinct_undirected_interbranch_pairs": 4417,
+  "edges_to_outside_inventory": 0,
+  "multiple_memberships": 0,
+  "no_shared_branch_edges": 8405,
+  "shared_branch_edges": 8521
+}

@@ -1,0 +1,15 @@
+{
+  "format": "lattik.navigation-example/0.1-draft",
+  "status": "illustrative_synthetic_not_runtime_contract",
+  "map_id": "demo-map",
+  "version": "demo-1",
+  "proof_usable": false,
+  "canonical_authority": false,
+  "scope": "synthetic demonstration only",
+  "anchors": [{"namespace":"demo","local_id":"a"},{"namespace":"demo","local_id":"b"},{"namespace":"demo","local_id":"c"}],
+  "regions": [{"id":"r1","members":["demo:a","demo:b"]},{"id":"r2","members":["demo:b","demo:c"]}],
+  "relations": [{"id":"e1","source":"demo:a","target":"demo:b","type":"demo:related","status":"synthetic","source_ref":"fixture:e1"},{"id":"e2","source":"demo:b","target":"demo:c","type":"demo:related","status":"synthetic","source_ref":"fixture:e2"}],
+  "landmarks": [{"anchor":"demo:b","role":"gateway","facet":"demo","method":"manual-example"}],
+  "corridors": [{"from":"demo:a","to":"demo:c","relation":"navigation_only","witnesses":["e1","e2"],"proof_usable":false}],
+  "coverage":{"status":"partial","included":["synthetic example"],"omitted":["all real knowledge"],"reason":"illustration"}
+}
