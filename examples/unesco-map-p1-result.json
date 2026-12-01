@@ -1,0 +1,26 @@
+{
+  "status": "local_reference_verified",
+  "input_archive_sha256": "5d1785a353d2d2bee8c6aab58c0b1f778b625849b1127257c73df9e16e223fe7",
+  "map_version": "3e9276eb7092e3bd4057ae12377f24b8b1fdd82714b6863075b7c9b4d38806b9",
+  "map_sha256": "591aadbd150bf5cd483b54925cde4d0875d9547614e35bb0b1f59140f606dcb8",
+  "stats": {
+    "branch_files": 88,
+    "distinct_concepts": 4500,
+    "distinct_directed_typed_edges": 16926,
+    "distinct_targets_outside_inventory": 0,
+    "distinct_undirected_interbranch_pairs": 4417,
+    "edges_to_outside_inventory": 0,
+    "multiple_memberships": 0,
+    "no_shared_branch_edges": 8405,
+    "shared_branch_edges": 8521
+  },
+  "gateway_candidates": 3256,
+  "typed_directed_corridors": 1972,
+  "directed_territory_pairs": 1959,
+  "map_bytes": 14074693,
+  "unit_tests_passed": 2,
+  "reference_count_match": true,
+  "repeat_build_equal": true,
+  "corridor_witness_sum": 8405,
+  "distributed_execution": false
+}

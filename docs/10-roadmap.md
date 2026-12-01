@@ -16,8 +16,10 @@
 
 ## Next implementation decision
 
-Choose an existing Linux host with the owner and measure storage/RAM before installation. Create a reference fixture from UNESCO JSON; write mapper/reducer and a local oracle. Then qualify actual HDFS/MapReduce with that fixture. Large dumps and Spark follow. Do not build a GUI or install MongoDB/HBase until needed.
+The LattiK-owned P2 Docker lab and two Streaming jobs are implemented. Local exact comparison passed. Qualify actual HDFS/YARN/MapReduce and restart on the owner host before proceeding. Large dumps and Spark follow. Do not build a GUI or install MongoDB/HBase until needed.
 
 ## Actual delivery status
 
-Foundational documentation, reproduced UNESCO audit, structurally validated original candidate JSON and a later local PRF-23 overlay. No Hadoop/Spark tests, massive benchmark, production database integration or publication. P numbers are milestones, not completed releases.
+Foundational documentation, reproduced UNESCO audit, structurally validated original candidate JSON and a later local PRF-23 overlay. P1 local map reference implemented and verified; see [UNESCO P1](12-unesco-p1.md). No actual Hadoop/Spark execution, massive benchmark, production database integration or publication. P numbers are milestones, not completed releases.
+
+P2 local Streaming comparison passed; Docker/YARN execution pending. See [Hadoop P2](13-hadoop-p2.md).

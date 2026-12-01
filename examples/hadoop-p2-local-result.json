@@ -1,0 +1,43 @@
+{
+  "format": "lattik.p2-fixture/0.1",
+  "proof_usable": false,
+  "canonical_authority": false,
+  "coverage": {
+    "status": "partial",
+    "included": "reference branch files; broader and related",
+    "omitted": [
+      "narrower inverse representation",
+      "workbench copies",
+      "Wikidata",
+      "Wikipedia",
+      "EncyK operational acquisition state"
+    ],
+    "outside_inventory_targets": []
+  },
+  "map_version": "3e9276eb7092e3bd4057ae12377f24b8b1fdd82714b6863075b7c9b4d38806b9",
+  "source_zip_sha256": "5d1785a353d2d2bee8c6aab58c0b1f778b625849b1127257c73df9e16e223fe7",
+  "stats": {
+    "branch_files": 88,
+    "distinct_concepts": 4500,
+    "distinct_directed_typed_edges": 16926,
+    "shared_branch_edges": 8521,
+    "no_shared_branch_edges": 8405,
+    "distinct_undirected_interbranch_pairs": 4417,
+    "edges_to_outside_inventory": 0,
+    "distinct_targets_outside_inventory": 0,
+    "multiple_memberships": 0
+  },
+  "landmarks": 3256,
+  "corridors": 1972,
+  "member_rows": 101924,
+  "count_rows": 13506,
+  "files": {
+    "observations.ndjson": "b1a0df86d8f3200dd4c4ca4febd0dd137958e31100a03382c4ce256f701e7a41",
+    "expected-members.tsv": "f6fe86889d0a08e9348d763483a4777771ea0857967191f88f5c3123273abd85",
+    "expected-counts.tsv": "2d5e5d7876bd7d6e47d3dacfa1b323ac317fcae990cdf0ba2f72a8dd9ce6c8d7"
+  },
+  "qualification": "LOCAL_STREAMING_WITH_SORT_ONLY",
+  "hadoop_executed": false,
+  "unit_tests_passed": 3,
+  "exact_members_and_counts_match": true
+}

@@ -17,7 +17,7 @@ A separate LattiK repository for reusable methods and derived contracts, initial
 | Konstellation | Human exploration and presentation | Future projection reader; no canon writes |
 | MathChallenges/Formulator | Specialized reference for landmark geography | Reuse principles and relevant code after audit |
 | diK / Kristalizer / Da'at | Existing semantic processing and admission pipelines | No LattiK-imposed changes |
-| kOA-Linux-Koali | Candidate durable local installation profile | Later qualification; no new platform mandate |
+| kOA-Linux-Koali | Independent platform; no P2 dependency | Only reconsider shared profiles if multiple consumers demonstrate a need |
 
 ## Flow
 
@@ -38,3 +38,5 @@ A local reference executor and a Hadoop/Spark executor should produce equivalent
 
 ---
 [Home](Home) · [Roadmap](Roadmap)
+
+The optional P2 lab is owned by LattiK itself. No platform-wide infrastructure admission or change is needed.

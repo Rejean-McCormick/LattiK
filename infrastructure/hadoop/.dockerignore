@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!hadoop.tar.gz
+!entrypoint.sh
+!conf/
+!conf/**

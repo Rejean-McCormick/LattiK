@@ -1,0 +1,27 @@
+name: lattik-p2
+services:
+  hadoop:
+    build:
+      context: .
+      args:
+        HADOOP_VERSION: ${HADOOP_VERSION:-3.5.0}
+        HADOOP_SHA512: ${HADOOP_SHA512:-}
+    image: lattik-hadoop:${HADOOP_VERSION:-3.5.0}
+    hostname: hadoop
+    mem_limit: 6g
+    cpus: 4
+    volumes:
+      - hadoop_data:/var/lib/lattik
+    networks:
+      - lab
+    healthcheck:
+      test: ["CMD-SHELL", "hdfs dfsadmin -report 2>/dev/null | grep -q 'Live datanodes (1)' && yarn node -list 2>/dev/null | grep -q 'RUNNING' && hdfs dfsadmin -safemode get 2>/dev/null | grep -q 'OFF'"]
+      interval: 10s
+      timeout: 15s
+      retries: 24
+      start_period: 30s
+networks:
+  lab:
+    internal: true
+volumes:
+  hadoop_data:

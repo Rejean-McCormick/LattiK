@@ -34,6 +34,10 @@ flowchart TD
 
 ## Current status
 
-Foundational documentation and a reproduced local UNESCO audit. The PRF-23 Arketype profile is present in an unreleased local update; ARK-20 remains a hypothesis. No LattiK runtime, production integration, Hadoop/Spark execution or massive benchmark is claimed.
+The [UNESCO P1 local map builder](UNESCO-P1) has reproduced the reference audit and generated a derived navigation map.
+
+Foundational documentation and a reproduced local UNESCO audit. The PRF-23 Arketype profile is present in an unreleased local update; ARK-20 remains a hypothesis. No production integration, Hadoop/Spark execution or massive benchmark is claimed.
 
 Navigation is not proof. Missing knowledge is not evidence of absence. A map never takes ownership of its referenced knowledge.
+
+[Hadoop P2](Hadoop-P2) — optional standalone lab, local equivalence passed, actual Hadoop execution pending.

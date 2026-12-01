@@ -51,7 +51,9 @@ The `wiki/` directory contains GitHub Wiki pages, maintained alongside the repos
 
 ## Getting started
 
-The repository contains documentation, non-normative examples, an Arketype profile reference and a standalone UNESCO audit. No Hadoop or Spark service is shipped or claimed tested.
+For the optional local Hadoop lab, see [Hadoop P2](docs/13-hadoop-p2.md). LattiK owns this lab; no kOA-Linux-Koali changes are required.
+
+The repository contains documentation, non-normative examples, an Arketype profile reference, a standalone UNESCO audit and a local P1 map builder. See [UNESCO P1](docs/12-unesco-p1.md). An optional standalone Hadoop P2 lab is shipped; local Streaming equivalence passed, actual Hadoop qualification is pending. Spark is not shipped.
 
 With Python 3 and the authorized EncyK source snapshot, run from the repository root:
 

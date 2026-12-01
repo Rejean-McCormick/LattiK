@@ -10,7 +10,7 @@ Reproduce Apache's single-node setup: NameNode/DataNode, ResourceManager/NodeMan
 
 Retain evidence: `hadoop version`, `java -version`, `hdfs dfsadmin -report`, `yarn node -list`, HDFS put/get and digest checks, successful YARN application and MapReduce job with counters, logs and HDFS output. Verify it did not run in local mode. A local Python pipeline is not proof. Test stop/restart and persistence. None of these Hadoop tests has been executed for this documentation.
 
-## First real distributed job
+## Initial proposed distributed job (superseded for P2 by the implementation below)
 
 Normalized TSV or NDJSON input: `(source_concept, type, target_concept, source_branch, target_branch)`, one row per exact triple in the reference corpus.
 
@@ -29,3 +29,7 @@ Exact local → HDFS/YARN on one machine → multiple machines if volume/latency
 
 ---
 [Home](Home) · [Roadmap](Roadmap)
+
+## P2 implemented profile
+
+Two Streaming jobs implement distinct composite membership keys followed by group counts. Local exact comparison passed, actual HDFS/YARN and restart remain unqualified. The lab belongs exclusively to LattiK; no kOA-Linux-Koali changes. See [Hadoop P2](Hadoop-P2).
